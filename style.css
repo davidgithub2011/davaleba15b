@@ -1,0 +1,994 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+header {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+}
+header nav {
+  position: fixed;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  box-shadow: 1px 1px 1px #e8e8e8;
+  z-index: 1000;
+  background-color: white;
+}
+header nav .NLD {
+  position: absolute;
+  left: 80px;
+}
+header nav .NLD h1 {
+  color: black;
+  font-size: 20px;
+}
+header nav .Naul {
+  width: 50%;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  position: absolute;
+  right: 80px;
+  list-style: none;
+}
+header nav .Naul li a {
+  color: black;
+  text-decoration: none;
+  font-weight: bold;
+}
+header nav .Naul li a:hover {
+  color: blue;
+  text-decoration: underline;
+}
+header nav .Naul li:first-child a {
+  color: blue;
+  text-decoration: underline;
+}
+
+main {
+  width: 100%;
+  height: auto;
+}
+main .S1 {
+  width: 100%;
+  height: 100vh;
+}
+
+.Bars {
+  display: none;
+  font-size: 2rem;
+  position: absolute;
+  right: 0;
+  cursor: pointer;
+}
+
+.Bars:focus-within .Dropdown {
+  display: flex;
+}
+
+.Dul {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 20px;
+  left: 30px;
+  list-style: none;
+}
+.Dul li a {
+  color: white;
+  text-decoration: none;
+}
+.Dul li:hover {
+  color: white;
+  -webkit-text-decoration: underline blue;
+          text-decoration: underline blue;
+}
+
+.Dropdown {
+  display: none;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  max-width: 1000px;
+  width: 250px;
+  min-width: 250px;
+  max-height: 400px;
+  height: 700px;
+  min-height: 500px;
+  background-color: #000052;
+  right: 0px;
+  top: 43px;
+  color: white;
+}
+
+main {
+  width: 100%;
+  height: auto;
+}
+
+.S1 {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.S1l {
+  width: 400px;
+  height: 400px;
+}
+.S1l h1 {
+  color: #010153;
+  font-size: 50px;
+}
+.S1l h1 span {
+  color: #ff8800;
+}
+.S1l h2 {
+  font-size: 25px;
+  margin-top: 18px;
+}
+.S1l h2 span {
+  color: #9f0000;
+}
+.S1l button {
+  margin-top: 20px;
+  width: 140px;
+  height: 40px;
+  border-radius: 20px;
+  color: white;
+  background-color: #1515c3;
+  outline: none;
+  border: none;
+  cursor: pointer;
+}
+.S1l .iul {
+  margin-top: 40px;
+  font-size: 30px;
+}
+.S1l .iul a {
+  text-decoration: none;
+}
+.S1l .iul a i {
+  color: #1515c3;
+}
+
+.S1r {
+  width: 400px;
+  height: 400px;
+  max-width: 800px;
+  max-height: 800px;
+  min-width: 50px;
+  min-height: 50px;
+}
+.S1r .JigarPotret img {
+  width: 380px;
+  height: 380px;
+  border-radius: 250px;
+  display: flex;
+}
+
+.S2 {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+}
+
+.AT {
+  position: absolute;
+  top: 10px;
+  left: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.AT i {
+  font-size: 40px;
+}
+.AT h1 {
+  font-size: 40px;
+}
+.AT h1 span {
+  color: #5e0087;
+}
+
+.AM {
+  display: flex;
+  position: relative;
+  left: 8%;
+  top: 80px;
+  width: 1050px;
+  height: 500px;
+}
+
+.AML {
+  width: 400px;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.AML img {
+  width: 300px;
+  border-radius: 20px;
+}
+
+.AMR {
+  width: 700px;
+  height: 100%;
+}
+.AMR .text {
+  margin-top: 50px;
+  margin-left: 30px;
+}
+.AMR .text .info p {
+  width: 300px;
+  margin-top: 15px;
+}
+.AMR .text .info p span {
+  color: blue;
+}
+.AMR button {
+  width: 140px;
+  height: 45px;
+  margin-top: 20px;
+  margin-left: 30px;
+  padding-bottom: 7px;
+  border: none;
+  outline: none;
+  background-color: #1515c3;
+  color: white;
+  border-radius: 5px;
+  box-shadow: 1px 5px 10px #4848ff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.AMIP {
+  width: 600px;
+  margin-top: 10px;
+}
+
+.S3 {
+  width: 100%;
+  height: 120vh;
+  background-color: #5d02bf;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.S3 h1 {
+  position: absolute;
+  top: 20px;
+  left: 630px;
+  color: white;
+  font-size: 35px;
+}
+.S3 h1 i {
+  margin-right: 10px;
+  font-size: 38px;
+}
+.S3 h1 span {
+  color: #fbe600;
+}
+.S3 .grid {
+  width: 1100px;
+  height: 700px;
+  border-radius: 20px;
+  background-color: #370071;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  justify-content: center;
+  align-items: center;
+  padding-left: 20px;
+}
+.S3 .grid .griditem {
+  width: 150px;
+  height: 120px;
+  background-color: #0a0a31;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.S3 .grid .griditem:hover {
+  background-color: #040412;
+  box-shadow: 1px 10px 5px rgba(8, 1, 75, 0.4392156863);
+}
+.S3 .grid .griditem img {
+  width: 60px;
+}
+.S3 .grid .griditem p {
+  color: white;
+  font-size: 25px;
+}
+
+.S4 {
+  width: 100%;
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  background-color: #e8f9ff;
+}
+
+.S4T {
+  position: absolute;
+  top: 20px;
+  left: 40%;
+}
+.S4T h1 span {
+  color: #7500a7;
+}
+.S4T P {
+  margin-left: -120px;
+  margin-top: 10px;
+  width: 550px;
+  max-width: 700px;
+  min-width: 50px;
+}
+
+.S4M {
+  width: 1000px;
+  height: auto;
+}
+.S4M .S4D1 {
+  width: 100%;
+  height: 150px;
+  margin-top: 20px;
+  background-color: white;
+  display: flex;
+  box-shadow: 5px 5px 5px #bcbcbc;
+  transition: 0.2s ease-in;
+}
+.S4M .S4D1 .Ls {
+  width: 250px;
+  height: 100%;
+  background: url(https://jigarsable.netlify.app/assets/images/educat/college.jpg) center center;
+  background-size: cover;
+}
+.S4M .S4D1 .Rs {
+  width: 750px;
+  height: 100%;
+  position: relative;
+  padding-left: 20px;
+  padding-top: 10px;
+}
+.S4M .S4D1 .Rs h1 {
+  font-size: 28px;
+  color: #111172;
+}
+.S4M .S4D1 .Rs p {
+  margin-top: 10px;
+}
+.S4M .S4D1 .Rs h3 {
+  font-size: 20px;
+  color: #017e01;
+  margin-top: 10px;
+}
+.S4M .S4D1:hover {
+  box-shadow: 5px 5px 5px #898989;
+}
+.S4M .S4D1 #Ls2 {
+  background: url(https://jigarsable.netlify.app/assets/images/educat/school.jpg) center center no-repeat;
+}
+
+.S5 {
+  width: 100%;
+  height: 140vh;
+  background-color: #0d0046;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.S5 .S5T h1 {
+  position: absolute;
+  top: 20px;
+  left: 630px;
+  color: white;
+  font-size: 35px;
+}
+.S5 .S5T h1 i {
+  margin-right: 10px;
+  font-size: 38px;
+}
+.S5 .S5T h1 span {
+  color: #fbe600;
+}
+.S5 .grid {
+  width: 900px;
+  position: relative;
+  top: 100px;
+  left: -50px;
+  height: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+.S5 .grid .griditem {
+  background: url(https://jigarsable.netlify.app/assets/images/projects/instagrammern.png) center center no-repeat;
+  background-size: cover;
+  width: 350px;
+  height: 300px;
+  position: relative;
+  border-radius: 10px;
+}
+.S5 .grid .griditem .GRB {
+  width: 100%;
+  height: 50px;
+  position: absolute;
+  bottom: 0;
+  background-color: #fbe600;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.S5 button {
+  width: 140px;
+  height: 40px;
+  border: 1px solid white;
+  border-radius: 5px;
+  color: white;
+  outline: none;
+  background: none;
+  position: absolute;
+  bottom: 40px;
+  left: 600px;
+  box-shadow: 1px 2px 5px #7d5bf6;
+  transition: 0.4s ease-in-out;
+  cursor: pointer;
+}
+.S5 button i {
+  margin-left: 10px;
+}
+.S5 button:hover {
+  background-color: white;
+  color: black;
+}
+.S5 button:hover i {
+  margin-left: 20px;
+}
+
+.S6 {
+  width: 100%;
+  height: 120vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.S6 .EXP {
+  width: 450px;
+  height: 100vh;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+}
+.S6 .EXP .EXPL {
+  width: 10px;
+  height: 88%;
+  background-color: #090727;
+  position: absolute;
+  z-index: 5;
+}
+.S6 .EXP .EXPD {
+  width: 400px;
+  height: 80px;
+  background-color: #ff7700;
+  border-radius: 10px;
+  position: relative;
+  padding-left: 20px;
+  padding-top: 10px;
+  margin-top: 20px;
+}
+.S6 .EXP .EXPD h5 {
+  margin-top: 3px;
+}
+.S6 .EXP .EXPD p {
+  font-size: 12px;
+  margin-top: 3px;
+}
+.S6 .EXP button {
+  width: 140px;
+  height: 45px;
+  margin-top: 20px;
+  margin-left: 30px;
+  padding-bottom: 7px;
+  border: none;
+  outline: none;
+  background-color: #1515c3;
+  color: white;
+  border-radius: 5px;
+  box-shadow: 1px 5px 10px #4848ff;
+  font-size: 1rem;
+  position: absolute;
+  bottom: 0;
+  left: 130px;
+  cursor: pointer;
+}
+
+.S7 {
+  width: 100%;
+  height: 70vh;
+  background-color: #e8f9ff;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.S7 .form {
+  position: relative;
+  width: 1000px;
+  height: 420px;
+  top: 20px;
+  background-color: white;
+  border-radius: 20px;
+}
+.S7 .form .LF {
+  position: absolute;
+  left: 0;
+  width: 500px;
+  height: 100%;
+  background-image: url(https://jigarsable.netlify.app/assets/images/contact1.png) center center no-repeat;
+  background-size: cover;
+}
+.S7 .form .LD {
+  width: 500px;
+  height: 100%;
+  position: absolute;
+  right: 0;
+}
+.S7 .form .LD .NL {
+  position: absolute;
+  top: 50px;
+}
+.S7 .form .LD .NL .NI {
+  width: 400px;
+  height: 45px;
+  padding-left: 10px;
+  outline: none;
+  border: 1px solid black;
+  background-color: #cef2ff;
+  color: black;
+  border-radius: 10px;
+}
+.S7 .form .LD .NL .NI::-moz-placeholder {
+  color: black;
+}
+.S7 .form .LD .NL .NI::placeholder {
+  color: black;
+}
+.S7 .form .LD .EL {
+  position: absolute;
+  top: 120px;
+}
+.S7 .form .LD .EL .EI {
+  width: 400px;
+  height: 45px;
+  padding-left: 10px;
+  outline: none;
+  border: 1px solid black;
+  background-color: #cef2ff;
+  color: black;
+  border-radius: 10px;
+}
+.S7 .form .LD .EL .EI::-moz-placeholder {
+  color: black;
+}
+.S7 .form .LD .EL .EI::placeholder {
+  color: black;
+}
+.S7 .form .LD .PL {
+  position: absolute;
+  top: 190px;
+}
+.S7 .form .LD .PL .PI {
+  width: 400px;
+  height: 45px;
+  padding-left: 10px;
+  outline: none;
+  border: 1px solid black;
+  background-color: #cef2ff;
+  color: black;
+  border-radius: 10px;
+}
+.S7 .form .LD .PL .PI::-moz-placeholder {
+  color: black;
+}
+.S7 .form .LD .PL .PI::placeholder {
+  color: black;
+}
+.S7 .form .LD .ML {
+  position: absolute;
+  top: 250px;
+}
+.S7 .form .LD .ML .MI {
+  width: 400px;
+  height: 105px;
+  padding-left: 10px;
+  outline: none;
+  border: 1px solid black;
+  background-color: #cef2ff;
+  color: black;
+  border-radius: 10px;
+}
+.S7 .form .LD .ML .MI::-moz-placeholder {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: black;
+}
+.S7 .form .LD .ML .MI::placeholder {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: black;
+}
+.S7 .form .LD button {
+  position: absolute;
+  bottom: 10px;
+  right: 100px;
+  width: 120px;
+  height: 40px;
+  padding-bottom: 7px;
+  border: none;
+  outline: none;
+  background-color: #1515c3;
+  color: white;
+  border-radius: 5px;
+  box-shadow: 1px 5px 10px #4848ff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.S7 .form .LD button i {
+  margin-left: 5px;
+}
+
+.S7T {
+  position: absolute;
+  top: 20px;
+}
+.S7T h1 span {
+  color: #5e0087;
+}
+
+footer {
+  width: 100%;
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0a0523;
+  color: white;
+}
+
+@media screen and (max-width: 1150px) {
+  .S2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 150vh;
+  }
+  .AM {
+    width: 700px;
+    height: 600px;
+    margin-right: 7%;
+  }
+  .AMIP {
+    width: 300px;
+  }
+  .S3 {
+    height: 300vh;
+  }
+  .S3 .grid {
+    height: 1000px;
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .S4 {
+    height: 100vh;
+  }
+  .S4M {
+    position: relative;
+    top: 100px;
+    width: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+  .S4M .S4D1 {
+    height: 200px;
+    margin-top: 20px;
+    max-width: 800px;
+  }
+  .S5 {
+    height: 180vh;
+  }
+  .S5 .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media screen and (max-width: 1000px) {
+  .S1l {
+    left: 120px;
+  }
+  .AM {
+    width: 650px;
+    height: 700px;
+  }
+  .AMR {
+    width: 500px;
+  }
+  .AMIP {
+    width: 250px;
+  }
+}
+@media screen and (max-width: 900px) {
+  .S4 {
+    height: 120vh;
+  }
+  .S4M {
+    top: 20px;
+    width: 700px;
+  }
+}
+@media screen and (max-width: 800px) {
+  .Bars {
+    display: flex;
+  }
+  nav .Naul li a {
+    display: none;
+  }
+  .S1 {
+    display: flex;
+    flex-direction: column;
+  }
+  .S1l {
+    left: 0px;
+    height: 460px;
+  }
+  .S1l button {
+    margin-top: 20px;
+  }
+  .S1r {
+    top: 550px;
+    left: -110px;
+  }
+  .S1r .JigarPotret img {
+    width: 250px;
+    height: 250px;
+  }
+  .S2 {
+    margin-top: 300px;
+    height: 200vh;
+  }
+  .AM {
+    flex-direction: column;
+    height: 1000px;
+    width: 300px;
+    left: 20px;
+  }
+  .AML {
+    width: 300px;
+  }
+  .AML img {
+    position: absolute;
+    left: 26px;
+    width: 250px;
+  }
+  .AMR {
+    width: 300px;
+  }
+  .S3 {
+    height: 300vh;
+  }
+  .S3 h1 {
+    position: absolute;
+    left: 200px;
+  }
+  .S3 .grid {
+    height: 250vh;
+    width: 400px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .S4T {
+    left: 180px;
+  }
+  .S4T p {
+    position: absolute;
+    width: 200px;
+    left: 180px;
+  }
+  .S4 {
+    height: 200vh;
+  }
+  .S4M {
+    top: 20px;
+    width: 500px;
+    left: 0;
+  }
+  .S4M .S4D1 {
+    width: 380px;
+    height: 400px;
+    flex-direction: row;
+  }
+  .S5 {
+    height: 300vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .S5 .S5T {
+    position: absolute;
+    left: -600px;
+    top: 10px;
+  }
+  .S5 .grid {
+    grid-template-columns: repeat(1, 1fr);
+    margin: 0;
+    position: relative;
+    left: 0;
+  }
+  .S5 button {
+    bottom: 10px;
+    left: 110px;
+  }
+  .S6 .EXP {
+    width: 320px;
+  }
+  .S6 .EXP .EXPD {
+    width: 300px;
+  }
+  .S6 .EXP button {
+    left: 60px;
+  }
+  .S7 .form {
+    width: 200px;
+  }
+  .S7 .form .LF {
+    display: none;
+  }
+  .S7 .form .LD .NL {
+    left: 300px;
+  }
+  .S7 .form .LD .NL .NI {
+    width: 200px;
+  }
+  .S7 .form .LD .EL {
+    left: 300px;
+  }
+  .S7 .form .LD .EL .EI {
+    width: 200px;
+  }
+  .S7 .form .LD .PL {
+    left: 300px;
+  }
+  .S7 .form .LD .PL .PI {
+    width: 200px;
+  }
+  .S7 .form .LD .ML {
+    left: 300px;
+  }
+  .S7 .form .LD .ML .MI {
+    width: 200px;
+  }
+  .S7 .form .LD button {
+    left: 300px;
+  }
+}
+@media screen and (max-width: 450px) {
+  .S1l {
+    position: relative;
+    width: 300px;
+  }
+  .S1r {
+    position: relative;
+    top: 150px;
+    left: -10px;
+    width: auto;
+  }
+  .AT {
+    left: 0;
+  }
+  .AM {
+    right: 10px;
+    width: 250px;
+    height: 900px;
+  }
+  .AML {
+    width: 250px;
+  }
+  .AML img {
+    width: 200px;
+  }
+  .AMR {
+    width: 250px;
+  }
+  .AMR .AMIP {
+    width: 200px;
+  }
+  .AMR .text .info p {
+    width: 100px;
+  }
+  .S3 {
+    height: 580vh;
+  }
+  .S3 h1 {
+    position: absolute;
+    left: 80px;
+  }
+  .S3 .grid {
+    height: 540vh;
+    width: 200px;
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .S4T {
+    left: 0px;
+  }
+  .S4M {
+    width: 400px;
+  }
+  .S4D1 {
+    width: 200px;
+  }
+  .S4D1 .Ls {
+    display: none;
+  }
+  .S4D1 .Rs {
+    width: 200px;
+  }
+  .S4D1 .Rs h1 {
+    width: 200px;
+  }
+  .S4D1 .Rs p {
+    width: 200px;
+  }
+  .S4D1 .Rs h3 {
+    width: 200px;
+  }
+  .S5 {
+    height: 230vh;
+  }
+  .S5 .grid .griditem {
+    width: 200px;
+    height: 200px;
+    overflow: hidden;
+  }
+  .S6 {
+    height: 200vh;
+  }
+  .S6 .EXP {
+    width: 320px;
+    height: 1200px;
+  }
+  .S6 .EXP .EXPL {
+    height: 71%;
+  }
+  .S6 .EXP .EXPD {
+    width: 200px;
+    height: 300px;
+  }
+  .S6 .EXP button {
+    left: 60px;
+  }
+}/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,991 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+header{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+        nav{
+        position: fixed;
+        display: flex;
+        align-items: center;
+        width: 100%;
+        height: 50px;
+        box-shadow: 1px 1px 1px #e8e8e8;
+        z-index: 1000;
+        background-color: white;
+        .NLD{
+            position: absolute;
+            left: 80px;
+            h1{
+                color: black;
+                font-size: 20px;
+            }
+        }
+        .Naul{
+            width: 50%;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            position: absolute;
+            right: 80px;
+            list-style: none;
+            li{
+                a{
+                    color: black;
+                    text-decoration: none;
+                    font-weight: bold;
+                    &:hover{
+                        color: blue;
+                        text-decoration: underline;
+                    }
+                }
+                &:first-child{
+                    a{
+                        color: blue;
+                        text-decoration: underline;
+                    }
+                }
+            }
+        }
+    }
+}
+main{
+    width: 100%;
+    height: auto;
+    .S1{
+        width: 100%;
+        height: 100vh;
+    }
+}
+.Bars{
+    display: none;
+    font-size: 2rem;
+    position: absolute;
+    right: 0;
+    cursor: pointer;
+}
+.Bars:focus-within{
+     .Dropdown{
+        display: flex;
+     }
+}
+.Dul{
+    width: 100px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    position:   absolute;
+    top: 20px;
+    left: 30px;
+    list-style: none;
+
+        li{
+            a{
+                color: white;
+                text-decoration: none;
+            }
+            &:hover{
+                color: white;
+                text-decoration: underline blue;
+            }
+        }
+}
+.Dropdown{
+    display: none;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    max-width: 1000px;
+    width: 250px;
+    min-width: 250px;
+    max-height: 400px;
+    height: 700px;
+    min-height: 500px;
+    background-color: #000052;
+    right: 0px;
+    top: 43px;
+    color: white;
+}
+main{
+    width: 100%;
+    height: auto;
+}
+.S1{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.S1l{
+    width: 400px;
+    height: 400px;
+        h1{
+            color: #010153;
+            font-size: 50px;
+                span{
+                    color: #ff8800;
+                }
+        }
+        h2{
+            font-size: 25px;
+            margin-top: 18px;
+            span{
+                color: #9f0000;
+            }
+        }
+        button{
+            margin-top: 20px;
+            width: 140px;
+            height: 40px;
+            border-radius: 20px;
+            color: white;
+            background-color: #1515c3;
+            outline: none;
+            border: none;
+            cursor: pointer;
+        }
+        .iul{
+            margin-top: 40px;
+            font-size: 30px;
+             a{
+                text-decoration: none;
+                i{
+                    color: #1515c3;
+                }
+             }
+        }
+}
+.S1r{
+    width: 400px;
+    height: 400px;
+    max-width: 800px;
+    max-height: 800px;
+    min-width: 50px;
+    min-height: 50px;
+    .JigarPotret{
+        img{
+            width: 380px;
+            height: 380px;
+            border-radius:  250px;
+            display: flex;
+        }    
+    }
+}
+.S2{
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.AT{
+    position: absolute;
+    top: 10px;
+    left: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    i{
+        font-size: 40px;
+    }
+    h1{
+        font-size: 40px;
+        span{
+            color: #5e0087;
+        }
+    }
+}
+.AM{
+    display: flex;
+    position: relative;
+    left: 8%;
+    top: 80px;
+    width: 1050px;
+    height: 500px;
+}
+.AML{
+    width: 400px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    img{
+        width: 300px;
+        border-radius: 20px;
+    }
+}
+.AMR{
+    width: 700px;
+    height: 100%;
+    .text{
+        margin-top: 50px;
+        margin-left: 30px;
+        .info{
+            p{
+                width: 300px;
+                margin-top: 15px;
+                span{
+                    color: blue;
+                }
+            }
+        }
+    }
+    button{
+        width: 140px;
+        height: 45px;
+        margin-top: 20px;
+        margin-left: 30px;
+        padding-bottom: 7px;
+        border: none;
+        outline: none;
+        background-color: #1515c3;
+        color: white;
+        border-radius: 5px;
+        box-shadow: 1px 5px 10px #4848ff;
+        font-size: 1rem;
+        cursor:  pointer;
+    }
+}
+.AMIP{
+    width: 600px;
+    margin-top: 10px;
+}
+.S3{
+    width: 100%;
+    height: 120vh;
+    background-color: #5d02bf;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    h1{
+        position: absolute;
+        top: 20px;
+        left: 630px;
+        color: white;
+        font-size: 35px;
+        i{
+            margin-right: 10px;
+            font-size: 38px;
+        }
+        span{
+            color: #fbe600;
+        }
+    }
+    .grid{
+        width: 1100px;
+        height: 700px;
+        border-radius: 20px;
+        background-color: #370071;
+        display: grid;
+        grid-template-columns: repeat(6,1fr);
+        justify-content: center;
+        align-items: center;
+        padding-left: 20px;
+        .griditem{
+            width: 150px;
+            height: 120px;
+            background-color: #0a0a31;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            &:hover{
+                background-color: #040412;
+                box-shadow: 1px 10px 5px #08014b70;
+            }
+            img{
+                width: 60px;
+            }
+            p{
+                color: white;
+                font-size: 25px;
+            }
+        }
+    }
+}
+.S4{
+    width: 100%;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    background-color: #e8f9ff;
+}
+.S4T{
+    position: absolute;
+    top: 20px;
+    left: 40%;
+    h1{
+        span{
+            color: #7500a7;
+        }
+    }
+    P{
+        margin-left: -120px;
+        margin-top: 10px;
+        width: 550px;
+        max-width: 700px;
+        min-width: 50px;
+    }
+}
+.S4M{
+    width: 1000px;
+    height: auto;
+    .S4D1{
+        width: 100%;
+        height: 150px;
+        margin-top: 20px;
+        background-color: white;
+        display: flex;
+        box-shadow: 5px 5px 5px #bcbcbc;
+        transition: 0.2s ease-in;
+        .Ls{
+            width: 250px;
+            height: 100%;
+            background: url(https://jigarsable.netlify.app/assets/images/educat/college.jpg) center center;
+            background-size: cover;
+        }
+        .Rs{
+            width: 750px;
+            height: 100%;
+            position: relative;
+            padding-left: 20px;
+            padding-top: 10px;
+            h1{
+                font-size: 28px;
+                color: #111172;
+            }
+            p{
+                margin-top: 10px;
+            }
+            h3{
+                font-size: 20px;
+                color: #017e01;
+                margin-top: 10px;
+            }
+        }
+        &:hover{
+            box-shadow: 5px 5px 5px #898989;
+        }
+        #Ls2{
+            background: url(https://jigarsable.netlify.app/assets/images/educat/school.jpg) center center no-repeat;
+        }
+    }
+}
+.S5{
+    width: 100%;
+    height: 140vh;
+    background-color: #0d0046;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+        .S5T{
+                h1{
+            position: absolute;
+            top: 20px;
+            left: 630px;
+            color: white;
+            font-size: 35px;
+            i{
+                margin-right: 10px;
+                font-size: 38px;
+            }
+            span{
+                color: #fbe600;
+            }
+        }
+    }
+    .grid{
+        width: 900px;
+        position: relative;
+        top: 100px;
+        left: -50px;
+        height: auto;
+        display: grid;
+        grid-template-columns: repeat( 3,1fr);
+        gap: 10px;
+        .griditem{
+            background: url(https://jigarsable.netlify.app/assets/images/projects/instagrammern.png) center center no-repeat;
+            background-size: cover;
+            width: 350px;
+            height: 300px;
+            position: relative;
+            border-radius: 10px;
+            .GRB{
+                width: 100%;
+                height: 50px;
+                position: absolute;
+                bottom: 0;
+                background-color: #fbe600;
+                border-bottom-left-radius: 10px;
+                border-bottom-right-radius: 10px;
+            }
+        }
+    }
+    button{
+        width: 140px;
+        height: 40px;
+        border: 1px solid white;
+        border-radius: 5px;
+        color: white;
+        outline: none;
+        background: none;
+        position: absolute;
+        bottom: 40px;
+        left: 600px;
+        box-shadow: 1px 2px 5px #7d5bf6;
+        transition: 0.4s ease-in-out;
+        cursor: pointer;
+        i{
+            margin-left: 10px;
+        }
+        &:hover{
+            background-color: white;
+            color: black;
+            i{
+                margin-left: 20px;
+            }
+        }
+    }
+}
+.S6{
+    width: 100%;
+    height: 120vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    .EXP{
+        width: 450px;
+        height: 100vh;
+        border: 1px solid black;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        position: relative;
+        .EXPL{
+            width: 10px;
+            height: 88%;
+            background-color: #090727;
+            position:absolute;
+            z-index: 5;
+        }
+        .EXPD{
+            width: 400px;
+            height: 80px;
+            background-color: #ff7700;
+            border-radius: 10px;
+            position: relative;
+            padding-left: 20px;
+            padding-top: 10px;
+            margin-top: 20px;
+            h5{
+                margin-top: 3px;
+            }
+            p{
+                font-size: 12px;
+                margin-top: 3px;
+            }
+        }
+        button{
+            width: 140px;
+            height: 45px;
+            margin-top: 20px;
+            margin-left: 30px;
+            padding-bottom: 7px;
+            border: none;
+            outline: none;
+            background-color: #1515c3;
+            color: white;
+            border-radius: 5px;
+            box-shadow: 1px 5px 10px #4848ff;
+            font-size: 1rem;
+            position: absolute;
+            bottom: 0;
+            left: 130px;
+            cursor:  pointer;
+        }
+    }
+}
+.S7{
+    width: 100%;
+    height: 70vh;
+    background-color: #e8f9ff;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .form{
+        position: relative;
+        width: 1000px;
+        height: 420px;
+        top: 20px;
+        background-color: white;
+        border-radius: 20px;
+        .LF{
+            position: absolute;
+            left: 0;
+            width: 500px;
+            height: 100%;
+            background-image: url(https://jigarsable.netlify.app/assets/images/contact1.png) center center no-repeat;
+            background-size: cover;
+        }
+        .LD{
+            width: 500px;
+            height: 100%;
+            position: absolute;
+            right: 0;
+            .NL{
+                position: absolute;
+                top: 50px;
+                .NI{
+                    width: 400px;
+                    height: 45px;
+                    padding-left: 10px;
+                    outline: none;
+                    border: 1px solid black;
+                    background-color: #cef2ff;
+                    color: black;
+                    border-radius: 10px;
+                    &::placeholder{
+                        color: black;
+                }
+                }
+            }
+            .EL{
+                position: absolute;
+                top: 120px;
+                .EI{
+                    width: 400px;
+                    height: 45px;
+                    padding-left: 10px;
+                    outline: none;
+                    border: 1px solid black;
+                    background-color: #cef2ff;
+                    color: black;
+                    border-radius: 10px;
+                    &::placeholder{
+                        color: black;
+                }
+                }
+            }
+            .PL{
+                position: absolute;
+                top: 190px;
+                .PI{
+                    width: 400px;
+                    height: 45px;
+                    padding-left: 10px;
+                    outline: none;
+                    border: 1px solid black;
+                    background-color: #cef2ff;
+                    color: black;
+                    border-radius: 10px;
+                    &::placeholder{
+                        color: black;
+                }
+                }
+            }
+            .ML{
+                position: absolute;
+                top: 250px;
+                .MI{
+                    width: 400px;
+                    height: 105px;
+                    padding-left: 10px;
+                    outline: none;
+                    border: 1px solid black;
+                    background-color: #cef2ff;
+                    color: black;
+                    border-radius: 10px;
+                    &::placeholder{
+                        position: absolute;
+                        top: 10px;
+                        left: 10px;
+                        color: black;
+                    }
+                }
+            }
+            button{
+                position: absolute;
+                bottom: 10px;
+                right: 100px;
+                width: 120px;
+                height: 40px;
+                padding-bottom: 7px;
+                border: none;
+                outline: none;
+                background-color: #1515c3;
+                color: white;
+                border-radius: 5px;
+                box-shadow: 1px 5px 10px #4848ff;
+                font-size: 1rem;
+                cursor:  pointer;
+                i{
+                    margin-left: 5px;
+                }
+            }
+        }
+    }
+}
+.S7T{
+    position: absolute;
+    top: 20px;
+    h1{
+        span{
+            color: #5e0087;
+        }
+    }
+}
+footer{
+    width: 100%;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0a0523;
+    color: white;
+}
+@media screen and (max-width:1150px){
+    .S2{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        height: 150vh;
+    }
+    .AM{
+        width: 700px;
+        height: 600px;
+        margin-right: 7%;
+    }
+        .AMIP{
+        width: 300px;
+    }
+    .S3{
+        height: 300vh;
+        .grid{
+            height: 1000px;
+            grid-template-columns: repeat(4,1fr);
+        }
+    }
+    .S4{
+        height: 100vh;
+    }
+    .S4M{
+        position: relative;
+        top: 100px;
+        width: 800px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        .S4D1{
+            height: 200px;
+            margin-top: 20px;
+            max-width: 800px;
+        } 
+    }
+    .S5{
+        height: 180vh;
+        .grid{
+            grid-template-columns: repeat(2,1fr);
+        }
+    }
+}
+@media screen and (max-width:1000px){
+    .S1l{
+        left: 120px;
+    }
+    .AM{
+        width: 650px;
+        height: 700px;
+    }
+    .AMR{
+        width: 500px;
+    }
+        .AMIP{
+        width: 250px;
+    }
+}
+@media screen and (max-width:900px){
+    .S4{
+        height: 120vh;
+    }
+    .S4M{
+        top: 20px;
+        width: 700px; 
+    }
+}
+@media screen and (max-width:800px){
+    .Bars{
+        display: flex;
+    }
+    nav{
+        .Naul{
+            li{
+                a{
+                    display: none;
+                }
+            }
+        }
+    }
+    .S1{
+        display: flex;
+        flex-direction: column;
+    }
+    .S1l{
+        left: 0px;
+        height: 460px;
+        button{
+            margin-top: 20px;
+        }
+    }
+    .S1r{
+        top: 550px;
+        left: -110px;
+        .JigarPotret{
+            img{
+                width: 250px;
+                height: 250px;
+            }
+        }
+    }
+    .S2{
+        margin-top: 300px;
+        height: 200vh;
+    }
+    .AM{
+        flex-direction: column;
+        height: 1000px;
+        width:  300px;
+        left: 20px;
+    }
+    .AML{
+        width: 300px;
+        img{
+            position: absolute;
+            left: 26px;
+            width: 250px;
+        }
+    }
+    .AMR{
+        width: 300px;
+    }
+    .S3{
+        height: 300vh;
+        h1{
+            position: absolute;
+            left: 200px;
+        }
+        .grid{
+            height: 250vh;
+            width: 400px;
+            grid-template-columns: repeat(2,1fr);
+        }
+    }
+    .S4T{
+       left: 180px; 
+       p{
+        position: absolute;
+            width: 200px;
+            left: 180px;
+       }
+    }
+    .S4{
+        height: 200vh;
+    }
+    .S4M{
+        top: 20px;
+        width: 500px; 
+        left: 0;
+        .S4D1{
+            width: 380px;
+            height: 400px;
+            flex-direction: row;
+        }
+    }
+    .S5{
+        height: 300vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        .S5T{
+            position: absolute;
+            left: -600px;
+            top: 10px;
+        }
+        .grid{
+            grid-template-columns: repeat(1,1fr);
+            margin: 0;
+            position: relative;
+            left: 0;
+        }
+        button{
+            bottom: 10px;
+            left: 110px;
+        }
+    }
+    .S6{
+        .EXP{
+            width: 320px;
+            .EXPD{
+                width: 300px;
+            }
+            button{
+                left: 60px;
+            }
+        }
+    }
+.S7{
+    .form{
+        width: 200px;
+        .LF{
+            display: none;
+        }
+        .LD{
+            .NL{
+                left: 300px;
+                .NI{
+                    width: 200px;
+                }
+            }
+            .EL{
+                left: 300px;
+                .EI{
+                    width: 200px;
+                }
+            }
+            .PL{
+                left: 300px;
+                .PI{
+                    width: 200px;
+                }
+            }
+            .ML{
+                left:   300px;
+                .MI{
+                    width: 200px;
+                }
+            }
+            button{
+                left: 300px;
+            }
+        }
+        }
+    }
+}
+@media screen and (max-width:450px){
+    .S1l{
+        position: relative;
+        width: 300px;
+    }
+    .S1r{
+        position: relative;
+        top: 150px;
+        left: -10px;
+        width: auto;
+    }
+    .AT{
+        left: 0;
+    }
+    .AM{
+        right: 10px;
+        width: 250px;
+        height: 900px;
+    }
+    .AML{
+        width: 250px;
+        img{
+            width: 200px;
+        }
+    }
+    .AMR{
+        width: 250px;
+        .AMIP{
+            width: 200px;
+        }
+        .text{
+            .info{
+                p{
+                width: 100px;
+                }
+            }
+        }
+    }
+    .S3{
+        height: 580vh;
+        h1{
+            position: absolute;
+            left: 80px;
+        }
+        .grid{
+            height: 540vh;
+            width: 200px;
+            grid-template-columns: repeat(1,1fr);
+        }
+    }
+    .S4T{
+        left: 0px;
+    }
+    .S4M{
+        width: 400px;
+    }
+    .S4D1{
+        width: 200px;
+        .Ls{
+            display: none;
+        }
+        .Rs{
+            width: 200px;
+            h1{
+                width: 200px;
+            }
+            p{
+                width: 200px;
+            }
+            h3{
+                width: 200px;
+            }
+        }
+    }
+    .S5{
+        height: 230vh;
+        .grid{
+            .griditem{
+                width: 200px;
+                height: 200px;
+                overflow: hidden;
+            }
+        }
+    }
+    .S6{
+        height: 200vh;
+        .EXP{
+            width: 320px;
+            height: 1200px;
+            .EXPL{
+                height: 71%;
+            }
+            .EXPD{
+                width: 200px;
+                height: 300px;
+            }
+            button{
+                left: 60px;
+            }
+        }
+    }
+}
